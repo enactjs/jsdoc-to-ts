@@ -1,6 +1,6 @@
 {
   "name": "@enact/jsdoc-to-ts",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "description": "Converts inline jsdoc comments to TypeScript .d.ts files",
   "main": "index.js",
   "author": "Roy Sutton <roy.sutton@lge.com>",
@@ -26,7 +26,7 @@
   ],
   "dependencies": {
     "documentation": "^14.0.3",
-    "glob": "^15.0.7",
+    "glob": "^15.0.20",
     "jsonata": "^2.3.3",
     "loglevel": "^1.9.2",
     "minimist": "^1.2.8",
